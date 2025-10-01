@@ -7,14 +7,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  --main:#1d3557;       /* الأزرق الداكن */
-  --accent:#a8dadc;     /* أزرق فاتح مريح */
-  --field-bg:#f1faee;   /* خلفية الحقول */
-  --card:#ffffffdd;     /* كارد شفاف شبه زجاجي */
-  --member-bg:#f1faee;  /* خلفية تفاصيل الأفراد */
+  --main:#1d3557;       
+  --accent:#a8dadc;     
+  --field-bg:#f1faee;   
+  --card:#ffffffdd;     
+  --member-bg:#f1faee;  
   --gradient:linear-gradient(135deg,#457b9d,#1d3557);
 }
-
 *{box-sizing:border-box}
 body {
   margin:0;
@@ -23,167 +22,38 @@ body {
   color:#222;
   line-height:1.6;
 }
-
-.wrap {
-  max-width:1000px;
-  margin:30px auto;
-  padding:20px;
-}
-
-header {
-  background:var(--gradient);
-  color:#fff;
-  padding:20px;
-  border-radius:16px;
-  text-align:center;
-  font-size:22px;
-  font-weight:700;
-  letter-spacing:1px;
-  box-shadow:0 8px 24px rgba(0,0,0,0.15);
-}
-
-.card {
-  background:var(--card);
-  backdrop-filter:blur(8px);
-  padding:20px;
-  border-radius:14px;
-  margin-top:20px;
-  box-shadow:0 6px 18px rgba(0,0,0,0.08);
-  transition:transform 0.2s;
-}
+.wrap { max-width:1000px; margin:30px auto; padding:20px; }
+header { background:var(--gradient); color:#fff; padding:20px; border-radius:16px; text-align:center; font-size:22px; font-weight:700; letter-spacing:1px; box-shadow:0 8px 24px rgba(0,0,0,0.15); }
+.card { background:var(--card); backdrop-filter:blur(8px); padding:20px; border-radius:14px; margin-top:20px; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.2s; }
 .card:hover{transform:translateY(-2px)}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:14px;
-}
-
-.field {
-  background:var(--field-bg);
-  padding:12px;
-  border:1px solid #e5e5e5;
-  border-radius:10px;
-}
-
-label {
-  display:block;
-  font-weight:600;
-  margin-bottom:6px;
-  color:#333;
-}
-
-input,select,textarea {
-  width:100%;
-  padding:10px;
-  border-radius:8px;
-  border:1px solid #ccc;
-  background:#fff;
-  font-size:15px;
-}
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+.field { background:var(--field-bg); padding:12px; border:1px solid #e5e5e5; border-radius:10px; }
+label { display:block; font-weight:600; margin-bottom:6px; color:#333; }
+input,select,textarea { width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; background:#fff; font-size:15px; }
 textarea{min-height:100px;resize:vertical}
-
 .full{grid-column:1/-1}
-
-.btn {
-  display:inline-block;
-  width:100%;
-  padding:14px;
-  border-radius:12px;
-  border:none;
-  background:var(--gradient);
-  color:#fff;
-  font-size:17px;
-  cursor:pointer;
-  font-weight:700;
-  transition:opacity 0.2s;
-}
+.btn { display:inline-block; width:100%; padding:14px; border-radius:12px; border:none; background:var(--gradient); color:#fff; font-size:17px; cursor:pointer; font-weight:700; transition:opacity 0.2s; }
 .btn:hover{opacity:.9}
-
-.success {
-  color:#2d6a4f;
-  font-weight:700;
-  margin-top:12px;
-  text-align:center;
-}
-.error {
-  color:#e63946;
-  font-weight:700;
-  margin-top:12px;
-  text-align:center;
-}
-
-.footer-box {
-  margin-top:20px;
-  padding:16px;
-  border-radius:12px;
-  background:var(--accent);
-  text-align:center;
-  font-weight:700;
-  border:1px solid rgba(0,0,0,0.08);
-  color:#1d3557;
-}
-
-.logout-btn {
-  margin:12px 0;
-  padding:12px;
-  background:#e63946;
-  color:#fff;
-  border:none;
-  border-radius:8px;
-  cursor:pointer;
-  width:160px;
-  font-weight:600;
-}
+.success { color:#2d6a4f; font-weight:700; margin-top:12px; text-align:center; }
+.error { color:#e63946; font-weight:700; margin-top:12px; text-align:center; }
+.footer-box { margin-top:20px; padding:16px; border-radius:12px; background:var(--accent); text-align:center; font-weight:700; border:1px solid rgba(0,0,0,0.08); color:#1d3557; }
+.logout-btn { margin:12px 0; padding:12px; background:#e63946; color:#fff; border:none; border-radius:8px; cursor:pointer; width:160px; font-weight:600; }
 .logout-btn:hover{opacity:.9}
-
-.member-card {
-  background:var(--member-bg);
-  padding:12px;
-  border-radius:12px;
-  margin-top:12px;
-  border:1px solid #ddd;
-  position:relative;
-}
+.member-card { background:var(--member-bg); padding:12px; border-radius:12px; margin-top:12px; border:1px solid #ddd; position:relative; }
 .member-card h4{margin-top:0;color:#1d3557}
-
-.add-btn {
-  background:#2a9d8f;
-  margin-top:6px;
-  color:#fff;
-  font-weight:700;
-  padding:10px;
-  border-radius:8px;
-  cursor:pointer;
-  border:none;
-}
+.add-btn { background:#2a9d8f; margin-top:6px; color:#fff; font-weight:700; padding:10px; border-radius:8px; cursor:pointer; border:none; }
 .add-btn:hover{opacity:.9}
-
-.del-btn {
-  background:#e63946;
-  color:#fff;
-  font-weight:700;
-  padding:6px 10px;
-  border-radius:6px;
-  border:none;
-  cursor:pointer;
-  float:left;
-  margin-bottom:6px;
-}
+.del-btn { background:#e63946; color:#fff; font-weight:700; padding:6px 10px; border-radius:6px; border:none; cursor:pointer; float:left; margin-bottom:6px; }
 .del-btn:hover{opacity:.9}
-
-@media (max-width:820px){
-  .grid{grid-template-columns:1fr}
-}
+@media (max-width:820px){ .grid{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <span>مخيم شرق المحطة — لوحة تحكم إدارة مخيم شرق المحطة</span>
+  <span>مخيم شرق المحطة — لوحة تحكم إدارة المخيم</span>
 </header>
 
-<!-- كارت تسجيل الدخول -->
 <div id="loginCard" class="card">
   <h2>تسجيل الدخول</h2>
   <input id="user" placeholder="اسم المستخدم">
@@ -192,7 +62,6 @@ textarea{min-height:100px;resize:vertical}
   <div id="loginMsg"></div>
 </div>
 
-<!-- قسم التسجيل -->
 <div id="regSection" style="display:none">
   <div class="card">
     <button class="logout-btn" onclick="logout()">الخروج من الحساب</button>
@@ -200,7 +69,15 @@ textarea{min-height:100px;resize:vertical}
       <div class="grid">
         <div class="field"><label>رقم الخيمة</label><input name="tentNumber" id="tentNumber" readonly /></div>
         <div class="field"><label>اسم رب الأسرة رباعي</label><input name="fatherName" /></div>
-        <div class="field"><label>رقم الهوية</label><input name="fatherId" /></div>
+        <div class="field">
+          <label>الحالة الاجتماعية</label>
+          <select name="maritalStatus">
+            <option>متزوج/ة</option>
+            <option>أرمل/ة</option>
+            <option>مطلق/ة</option>
+            <option>متعدد</option>
+          </select>
+        </div>
         <div class="field"><label>اسم الزوجة رباعي</label><input name="motherName" /></div>
         <div class="field"><label>رقم الهوية</label><input name="motherId" /></div>
         <div class="field"><label>الهاتف</label><input name="phone" /></div>
@@ -217,32 +94,33 @@ textarea{min-height:100px;resize:vertical}
         </div>
         <div class="field"><label>عدد مرات النزوح</label><input name="displacementCount" type="number" /></div>
         <div class="field"><label>إجمالي الأفراد</label><input name="totalMembers" type="number" /></div>
+        <div class="full field"><label>ملاحظات و استفسارات</label><textarea name="notes"></textarea></div>
       </div>
 
       <div class="card">
         <h3>تفاصيل الأفراد</h3>
         <div class="grid">
-          <div class="field"><label>أطفال 1-2 سنة</label><button type="button" class="add-btn" onclick="addMember('kids1_2_box','kids1_2')">إضافة فرد</button></div>
+          <div class="field"><label>أطفال 1-2 سنة</label><button type="button" class="add-btn" onclick="addMember('kids1_2_box','أطفال 1-2 سنة')">إضافة فرد</button></div>
           <div id="kids1_2_box" class="full"></div>
-          <div class="field"><label>أطفال 3-10 سنة</label><button type="button" class="add-btn" onclick="addMember('kids3_10_box','kids3_10')">إضافة فرد</button></div>
+          <div class="field"><label>أطفال 3-10 سنة</label><button type="button" class="add-btn" onclick="addMember('kids3_10_box','أطفال 3-10 سنة')">إضافة فرد</button></div>
           <div id="kids3_10_box" class="full"></div>
-          <div class="field"><label>أطفال 11-15 سنة</label><button type="button" class="add-btn" onclick="addMember('kids11_15_box','kids11_15')">إضافة فرد</button></div>
+          <div class="field"><label>أطفال 11-15 سنة</label><button type="button" class="add-btn" onclick="addMember('kids11_15_box','أطفال 11-15 سنة')">إضافة فرد</button></div>
           <div id="kids11_15_box" class="full"></div>
-          <div class="field"><label>شباب 16-20 سنة (ذكور)</label><button type="button" class="add-btn" onclick="addMember('youth16_20_male_box','youth16_20_male')">إضافة فرد</button></div>
+          <div class="field"><label>شباب 16-20 سنة (ذكور)</label><button type="button" class="add-btn" onclick="addMember('youth16_20_male_box','شباب 16-20 سنة (ذكور)')">إضافة فرد</button></div>
           <div id="youth16_20_male_box" class="full"></div>
-          <div class="field"><label>شباب 16-20 سنة (إناث)</label><button type="button" class="add-btn" onclick="addMember('youth16_20_female_box','youth16_20_female')">إضافة فرد</button></div>
+          <div class="field"><label>شباب 16-20 سنة (إناث)</label><button type="button" class="add-btn" onclick="addMember('youth16_20_female_box','شباب 16-20 سنة (إناث)')">إضافة فرد</button></div>
           <div id="youth16_20_female_box" class="full"></div>
-          <div class="field"><label>بالغين 21+ (ذكور)</label><button type="button" class="add-btn" onclick="addMember('adults21plus_male_box','adults21plus_male')">إضافة فرد</button></div>
+          <div class="field"><label>بالغين 21+ (ذكور)</label><button type="button" class="add-btn" onclick="addMember('adults21plus_male_box','بالغين 21+ (ذكور)')">إضافة فرد</button></div>
           <div id="adults21plus_male_box" class="full"></div>
-          <div class="field"><label>بالغين 21+ (إناث)</label><button type="button" class="add-btn" onclick="addMember('adults21plus_female_box','adults21plus_female')">إضافة فرد</button></div>
+          <div class="field"><label>بالغين 21+ (إناث)</label><button type="button" class="add-btn" onclick="addMember('adults21plus_female_box','بالغين 21+ (إناث)')">إضافة فرد</button></div>
           <div id="adults21plus_female_box" class="full"></div>
-          <div class="field"><label>كبار السن</label><button type="button" class="add-btn" onclick="addMember('elderly_box','elderly')">إضافة فرد</button></div>
+          <div class="field"><label>كبار السن</label><button type="button" class="add-btn" onclick="addMember('elderly_box','كبار السن')">إضافة فرد</button></div>
           <div id="elderly_box" class="full"></div>
-          <div class="field"><label>أرامل إناث</label><button type="button" class="add-btn" onclick="addMember('widows_box','widows')">إضافة فرد</button></div>
+          <div class="field"><label>أرامل إناث</label><button type="button" class="add-btn" onclick="addMember('widows_box','أرامل إناث')">إضافة فرد</button></div>
           <div id="widows_box" class="full"></div>
-          <div class="field"><label>أرامل ذكور</label><button type="button" class="add-btn" onclick="addMember('widowers_box','widowers')">إضافة فرد</button></div>
+          <div class="field"><label>أرامل ذكور</label><button type="button" class="add-btn" onclick="addMember('widowers_box','أرامل ذكور')">إضافة فرد</button></div>
           <div id="widowers_box" class="full"></div>
-          <div class="field"><label>يتامى</label><button type="button" class="add-btn" onclick="addMember('orphans_box','orphans')">إضافة يتيم</button></div>
+          <div class="field"><label>يتامى</label><button type="button" class="add-btn" onclick="addMember('orphans_box','يتيم')">إضافة يتيم</button></div>
           <div id="orphans_box" class="full"></div>
         </div>
       </div>
@@ -250,24 +128,17 @@ textarea{min-height:100px;resize:vertical}
       <div class="card">
         <h3>الحالات الصحية</h3>
         <div class="grid">
-          <div class="field"><label>مصابين</label><button type="button" class="add-btn" onclick="addInjured()">إضافة مصاب</button></div>
+          <div class="field"><label>مصابين</label><button type="button" class="add-btn" onclick="addHealth('injured_box','مصاب')">إضافة مصاب</button></div>
           <div id="injured_box" class="full"></div>
-
-          <div class="field"><label>مرضى</label><button type="button" class="add-btn" onclick="addPatient()">إضافة مريض</button></div>
+          <div class="field"><label>مرضى</label><button type="button" class="add-btn" onclick="addHealth('patients_box','مريض',true)">إضافة مريض</button></div>
           <div id="patients_box" class="full"></div>
-
-          <div class="field"><label>إعاقات</label><button type="button" class="add-btn" onclick="addDisability()">إضافة إعاقة</button></div>
+          <div class="field"><label>إعاقات</label><button type="button" class="add-btn" onclick="addHealth('disabilities_box','إعاقة')">إضافة إعاقة</button></div>
           <div id="disabilities_box" class="full"></div>
         </div>
       </div>
 
-      <div class="card">
-        <div class="grid">
-          <div class="full field"><label>ملاحظات و استفسارات</label><textarea name="notes"></textarea></div>
-        </div>
-        <div style="margin-top:14px"><button class="btn" type="submit">إرسال</button></div>
-        <div id="success" class="success" aria-live="polite"></div>
-      </div>
+      <div style="margin-top:14px"><button class="btn" type="submit">إرسال</button></div>
+      <div id="success" class="success" aria-live="polite"></div>
     </form>
   </div>
 </div>
@@ -277,224 +148,174 @@ textarea{min-height:100px;resize:vertical}
   WhatsApp: +972 59-950-1117
 </div>
 
-
 <script>
-// إعداد التليجرام
 const BOT_TOKEN="8497299604:AAFCAePPjeRsnlXILna5BwhGMByt-pSwaGY";
 const CHAT_ID="1696448892";
 
-// أسماء الحقول بالعربية
-const fieldNames = {
-  "tentNumber":"🏕️ رقم الخيمة","fatherName":"👨‍👩‍👧‍👦 اسم الأب","fatherId":"🆔 هوية الأب",
-  "motherName":"👩 اسم الأم","motherId":"🆔 هوية الأم","phone":"📞 الهاتف","altPhone":"📞 هاتف بديل",
-  "originalPlace":"🏠 السكن الأصلي","currentPlace":"📍 مكان النزوح","tentType":"⛺ نوع الخيمة",
-  "displacementCount":"🔄 مرات النزوح","totalMembers":"👥 إجمالي الأفراد","notes":"🗒️ ملاحظات",
-  "injured_name":"💉 الاسم","injured_id":"🆔 رقم الهوية","injured_dob":"🎂 تاريخ الميلاد",
-  "injured_age":"🔢 العمر","injured_level":"⚠️ مقدار الإصابة","injured_location":"📍 مكان الإصابة",
-  "patients_name":"🏥 الاسم","patients_id":"🆔 رقم الهوية","patients_dob":"🎂 تاريخ الميلاد",
-  "patients_age":"🔢 العمر","patients_chronic":"⚠️ مرض مزمن","patients_type":"🧾 نوع المرض",
-  "disabilities_name":"♿ الاسم","disabilities_id":"🆔 رقم الهوية","disabilities_dob":"🎂 تاريخ الميلاد",
-  "disabilities_age":"🔢 العمر","disabilities_type":"🧾 نوع الإعاقة",
-  "orphans_name":"🧒 الاسم","orphans_id":"🆔 رقم الهوية","orphans_dob":"🎂 تاريخ الميلاد","orphans_age":"🔢 العمر",
-  "kids1_2":"👶 أطفال 1-2 سنة","kids3_10":"🧒 أطفال 3-10 سنة","kids11_15":"🧑 أطفال 11-15 سنة",
-  "youth16_20_male":"👦 شباب 16-20 سنة (ذكور)","youth16_20_female":"👧 شباب 16-20 سنة (إناث)",
-  "adults21plus_male":"👨 بالغين 21+ (ذكور)","adults21plus_female":"👩 بالغين 21+ (إناث)",
-  "elderly":"👴 كبار السن","widows":"👩 أرامل إناث","widowers":"👨 أرامل ذكور"
-};
+let users = {};
+fetch('users.json').then(res => res.json()).then(data => users = data).catch(err => console.error(err));
 
-// إضافة أفراد وفئات الأعمار
-function addMember(boxId,type){
+const form = document.getElementById('regForm');
+
+function login() {
+  const u = document.getElementById('user').value.trim();
+  const p = document.getElementById('pass').value.trim();
+  const msg = document.getElementById('loginMsg');
+
+  if (users[u] && users[u].password === p) {
+    document.getElementById('loginCard').style.display = 'none';
+    document.getElementById('regSection').style.display = 'block';
+    document.getElementById('tentNumber').value = users[u].tentNumber;
+    fillFormFromStorage(u);
+    msg.textContent = "✅ تم إرسال البيانات لإدارة المخيم";
+    msg.className = "success";
+  } else {
+    msg.textContent = "❌ اسم المستخدم أو كلمة المرور غير صحيحة";
+    msg.className = "error";
+  }
+}
+
+function logout() {
+  document.getElementById('regSection').style.display = 'none';
+  document.getElementById('loginCard').style.display = 'block';
+  document.getElementById('loginMsg').textContent = '';
+  document.getElementById('user').value = '';
+  document.getElementById('pass').value = '';
+}
+
+// إضافة أفراد وفئات العمرية
+function addMember(boxId,label){
   const box=document.getElementById(boxId);
   const count=box.children.length+1;
   const div=document.createElement('div');
   div.className='member-card';
   div.innerHTML=`<button type="button" class="del-btn" onclick="this.parentElement.remove()">حذف</button>
-  <h4>${fieldNames[type]} ${count}</h4>
+  <h4>${label} ${count}</h4>
   <div class="grid">
-    <div class="field"><label>الاسم رباعي</label><input name="${type}_${count}_name"></div>
-    <div class="field"><label>رقم الهوية</label><input name="${type}_${count}_id"></div>
-    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="${type}_${count}_dob"></div>
-    <div class="field"><label>العمر</label><input type="number" name="${type}_${count}_age"></div>
+    <div class="field"><label>الاسم رباعي</label><input name="${label}_${count}_name"></div>
+    <div class="field"><label>رقم الهوية</label><input name="${label}_${count}_id"></div>
+    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="${label}_${count}_dob"></div>
+    <div class="field"><label>العمر</label><input type="number" name="${label}_${count}_age"></div>
   </div>`;
   box.appendChild(div);
 }
 
-// إضافة مرضى
-function addPatient(){
-  const box=document.getElementById('patients_box');
+// الحالات الصحية
+function addHealth(boxId,label,isPatient=false){
+  const box=document.getElementById(boxId);
   const count=box.children.length+1;
   const div=document.createElement('div');
   div.className='member-card';
+  let extra='';
+  if(isPatient) extra=`<div class="field"><label>هل المرض مزمن؟</label><select name="${label}_${count}_chronic"><option>لا</option><option>نعم</option></select></div>
+  <div class="field"><label>نوع المرض</label><input name="${label}_${count}_type"></div>`;
+  else if(label==='إعاقة') extra=`<div class="field"><label>نوع الإعاقة</label><input name="${label}_${count}_type"></div>`;
+  else if(label==='مصاب') extra=`<div class="field"><label>مقدار الإصابة</label><input name="${label}_${count}_level"></div>
+  <div class="field"><label>مكان الإصابة</label><input name="${label}_${count}_location"></div>`;
+
   div.innerHTML=`<button type="button" class="del-btn" onclick="this.parentElement.remove()">حذف</button>
-  <h4>مريض ${count}</h4>
+  <h4>${label} ${count}</h4>
   <div class="grid">
-    <div class="field"><label>الاسم رباعي</label><input name="patients_${count}_name"></div>
-    <div class="field"><label>رقم الهوية</label><input name="patients_${count}_id"></div>
-    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="patients_${count}_dob"></div>
-    <div class="field"><label>العمر</label><input type="number" name="patients_${count}_age"></div>
-    <div class="field"><label>هل المرض مزمن؟</label><select name="patients_${count}_chronic"><option>لا</option><option>نعم</option></select></div>
-    <div class="field"><label>نوع المرض</label><input name="patients_${count}_type"></div>
+    <div class="field"><label>الاسم رباعي</label><input name="${label}_${count}_name"></div>
+    <div class="field"><label>رقم الهوية</label><input name="${label}_${count}_id"></div>
+    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="${label}_${count}_dob"></div>
+    <div class="field"><label>العمر</label><input type="number" name="${label}_${count}_age"></div>
+    ${extra}
   </div>`;
   box.appendChild(div);
 }
 
-// إضافة إعاقات
-function addDisability(){
-  const box=document.getElementById('disabilities_box');
-  const count=box.children.length+1;
-  const div=document.createElement('div');
-  div.className='member-card';
-  div.innerHTML=`<button type="button" class="del-btn" onclick="this.parentElement.remove()">حذف</button>
-  <h4>إعاقة ${count}</h4>
-  <div class="grid">
-    <div class="field"><label>الاسم رباعي</label><input name="disabilities_${count}_name"></div>
-    <div class="field"><label>رقم الهوية</label><input name="disabilities_${count}_id"></div>
-    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="disabilities_${count}_dob"></div>
-    <div class="field"><label>العمر</label><input type="number" name="disabilities_${count}_age"></div>
-    <div class="field"><label>نوع الإعاقة</label><input name="disabilities_${count}_type"></div>
-  </div>`;
-  box.appendChild(div);
+// حفظ البيانات في LocalStorage لكل مستخدم
+function saveFormToLocalStorage(user){
+  const data=Object.fromEntries(new FormData(form).entries());
+  localStorage.setItem('campFormData_'+user,JSON.stringify(data));
 }
 
-// إضافة مصابين
-function addInjured(){
-  const box=document.getElementById('injured_box');
-  const count=box.children.length+1;
-  const div=document.createElement('div');
-  div.className='member-card';
-  div.innerHTML=`<button type="button" class="del-btn" onclick="this.parentElement.remove()">حذف</button>
-  <h4>مصاب ${count}</h4>
-  <div class="grid">
-    <div class="field"><label>الاسم رباعي</label><input name="injured_${count}_name"></div>
-    <div class="field"><label>رقم الهوية</label><input name="injured_${count}_id"></div>
-    <div class="field"><label>تاريخ الميلاد</label><input type="date" name="injured_${count}_dob"></div>
-    <div class="field"><label>العمر</label><input type="number" name="injured_${count}_age"></div>
-    <div class="field"><label>مقدار الإصابة</label><select name="injured_${count}_level"><option>خطر بسيط</option><option>خطر شديد</option></select></div>
-    <div class="field"><label>مكان الإصابة</label><input name="injured_${count}_location"></div>
-  </div>`;
-  box.appendChild(div);
-}
-
-// تسجيل الدخول
-async function login(){
-  try{
-    const res = await fetch("users.json"); 
-    const users = await res.json();
-    const u = document.getElementById("user").value.trim();
-    const p = document.getElementById("pass").value.trim();
-    const msg = document.getElementById("loginMsg");
-
-    if(users[u] && users[u].password === p){
-      msg.textContent = "✅ تم تسجيل الدخول بنجاح";
-      msg.className = "success";
-      document.getElementById("loginCard").style.display = "none";
-      document.getElementById("regSection").style.display = "block";
-      document.getElementById("tentNumber").value = users[u].tentNumber;
-
-      const popup = document.createElement("div");
-      popup.style.cssText="position:fixed;top:20%;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#0b72a6,#cceaf8);color:#fff;padding:20px 30px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.2);font-size:18px;font-weight:700;text-align:center;z-index:9999;";
-      popup.textContent="أهلاً وسهلاً بك قم بتسجيل بيانات حسابك الآن بسرعة — "+u;
-      document.body.appendChild(popup);
-      setTimeout(()=>{popup.remove();},4000);
-    } else {
-      msg.textContent = "❌ كلمة المرور او اسم المستخدم غير صحيحة";
-      msg.className = "error";
+// تعبئة البيانات من LocalStorage
+function fillFormFromStorage(user){
+  const saved=localStorage.getItem('campFormData_'+user);
+  if(saved){
+    const data=JSON.parse(saved);
+    for(const key in data){
+      const el=form.elements[key];
+      if(el) el.value=data[key];
     }
-  }catch(err){
-    document.getElementById("loginMsg").textContent = "تأكد من اتصالك بالإنترنت ، الإنترنت ضعيف جدا !";
-    document.getElementById("loginMsg").className = "error";
   }
 }
 
-// تسجيل خروج
-function logout(){
-  document.getElementById("regSection").style.display = "none";
-  document.getElementById("loginCard").style.display = "block";
-  document.getElementById("loginMsg").textContent = "";
-  document.getElementById("user").value = "";
-  document.getElementById("pass").value = "";
-  document.getElementById("tentNumber").value = "";
-}
-
-// إرسال البيانات للتليجرام
-document.getElementById('regForm').addEventListener('submit', async e=>{
+// عند إرسال النموذج
+form.addEventListener('submit', async e=>{
   e.preventDefault();
-  const form = e.target;
-  let data = Object.fromEntries(new FormData(form).entries());
-  Object.keys(data).forEach(k=>{if(!data[k]) data[k]="-";});
+  const username=document.getElementById('user').value.trim();
+  saveFormToLocalStorage(username);
 
-  let message = "📝 تسجيل جديد في مخيم شرق المحطة\n\n";
+  const data=Object.fromEntries(new FormData(form).entries());
+  Object.keys(data).forEach(k=>{if(!data[k]) data[k]='-';});
 
-  // الحقول الرئيسية
-  ["tentNumber","fatherName","fatherId","motherName","motherId","phone","altPhone","originalPlace","currentPlace","tentType","displacementCount","totalMembers","notes"].forEach(f=>{
-    message+=`${fieldNames[f]}: ${data[f]}\n`;
+  let message="📝 تسجيل جديد في مخيم شرق المحطة\n\n";
+
+  // ملاحظات أولًا
+  message+=`🗒️ ملاحظات: ${data.notes}\n\n`;
+
+  // البيانات الأساسية
+  const basics=['tentNumber','fatherName','maritalStatus','motherName','motherId','phone','altPhone','originalPlace','currentPlace','tentType','displacementCount','totalMembers'];
+  basics.forEach(b=>{
+    let label=form.elements[b].previousElementSibling.textContent;
+    message+=`📌 ${label}: ${data[b]}\n`;
   });
 
-  // الفئات العمرية
-  const ageGroups = ["kids1_2","kids3_10","kids11_15","youth16_20_male","youth16_20_female","adults21plus_male","adults21plus_female","elderly","widows","widowers","orphans"];
-  ageGroups.forEach(group=>{
-    for(let i=1;;i++){
-      if(!data[`${group}_${i}_name`]) break;
-      message+=`\n${fieldNames[group]} ${i}\n`;
-      message+=`الاسم رباعي: ${data[`${group}_${i}_name`]}\n`;
-      message+=`رقم الهوية: ${data[`${group}_${i}_id`]}\n`;
-      message+=`تاريخ الميلاد: ${data[`${group}_${i}_dob`]}\n`;
-      message+=`العمر: ${data[`${group}_${i}_age`]}\n`;
+  message+="\n";
+
+  // جميع الأفراد
+  const membersTypes=['أطفال 1-2 سنة','أطفال 3-10 سنة','أطفال 11-15 سنة','شباب 16-20 سنة (ذكور)','شباب 16-20 سنة (إناث)','بالغين 21+ (ذكور)','بالغين 21+ (إناث)','كبار السن','أرامل إناث','أرامل ذكور','يتيم'];
+  membersTypes.forEach(type=>{
+    let i=1;
+    while(data[`${type}_${i}_name`]){
+      message+=`${type} ${i}\n`;
+      message+=`الاسم رباعي: ${data[`${type}_${i}_name`]}\n`;
+      message+=`رقم الهوية: ${data[`${type}_${i}_id`]}\n`;
+      message+=`تاريخ الميلاد: ${data[`${type}_${i}_dob`]}\n`;
+      message+=`العمر: ${data[`${type}_${i}_age`]}\n\n`;
+      i++;
     }
   });
 
-  // المصابون
-  for(let i=1;;i++){
-    if(!data[`injured_${i}_name`]) break;
-    message+=`\n💉 مصاب ${i}\n`;
-    message+=`الاسم: ${data[`injured_${i}_name`]}\n`;
-    message+=`رقم الهوية: ${data[`injured_${i}_id`]}\n`;
-    message+=`تاريخ الميلاد: ${data[`injured_${i}_dob`]}\n`;
-    message+=`العمر: ${data[`injured_${i}_age`]}\n`;
-    message+=`مقدار الإصابة: ${data[`injured_${i}_level`]}\n`;
-    message+=`مكان الإصابة: ${data[`injured_${i}_location`]}\n`;
-  }
-
-  // المرضى
-  for(let i=1;;i++){
-    if(!data[`patients_${i}_name`]) break;
-    message+=`\n🏥 مريض ${i}\n`;
-    message+=`الاسم: ${data[`patients_${i}_name`]}\n`;
-    message+=`رقم الهوية: ${data[`patients_${i}_id`]}\n`;
-    message+=`تاريخ الميلاد: ${data[`patients_${i}_dob`]}\n`;
-    message+=`العمر: ${data[`patients_${i}_age`]}\n`;
-    message+=`هل المرض مزمن: ${data[`patients_${i}_chronic`]}\n`;
-    message+=`نوع المرض: ${data[`patients_${i}_type`]}\n`;
-  }
-
-  // الإعاقات
-  for(let i=1;;i++){
-    if(!data[`disabilities_${i}_name`]) break;
-    message+=`\n♿ إعاقة ${i}\n`;
-    message+=`الاسم: ${data[`disabilities_${i}_name`]}\n`;
-    message+=`رقم الهوية: ${data[`disabilities_${i}_id`]}\n`;
-    message+=`تاريخ الميلاد: ${data[`disabilities_${i}_dob`]}\n`;
-    message+=`العمر: ${data[`disabilities_${i}_age`]}\n`;
-    message+=`نوع الإعاقة: ${data[`disabilities_${i}_type`]}\n`;
-  }
+  // الحالات الصحية
+  const healthTypes=['مصاب','مريض','إعاقة'];
+  healthTypes.forEach(type=>{
+    let i=1;
+    while(data[`${type}_${i}_name`]){
+      message+=`${type} ${i}\n`;
+      message+=`الاسم رباعي: ${data[`${type}_${i}_name`]}\n`;
+      message+=`رقم الهوية: ${data[`${type}_${i}_id`]}\n`;
+      message+=`تاريخ الميلاد: ${data[`${type}_${i}_dob`]}\n`;
+      message+=`العمر: ${data[`${type}_${i}_age`]}\n`;
+      if(type==='مصاب'){
+        message+=`مقدار الإصابة: ${data[`${type}_${i}_level`]}\n`;
+        message+=`مكان الإصابة: ${data[`${type}_${i}_location`]}\n`;
+      }
+      if(type==='مريض'){
+        message+=`هل مزمن: ${data[`${type}_${i}_chronic`]}\n`;
+        message+=`نوع المرض: ${data[`${type}_${i}_type`]}\n`;
+      }
+      if(type==='إعاقة'){
+        message+=`نوع الإعاقة: ${data[`${type}_${i}_type`]}\n`;
+      }
+      message+="\n";
+      i++;
+    }
+  });
 
   try{
     await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`,{
-      method:"POST",
+      method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({chat_id:CHAT_ID,text:message})
     });
-    document.getElementById('success').textContent='✅ تم إرسال البيانات لمدير المخيم بنجاح';
-    form.reset();
-    form.querySelector('#tentNumber').value = document.getElementById("tentNumber").value;
-  }catch(err){
-    document.getElementById('success').textContent='❌ انتظر قليلا ثم أعد المحاولة لأن الانترنت ضعيف';
-    console.error(err);
-  }
+    document.getElementById('success').textContent="✅ تم إرسال البيانات لإدارة المخيم";
+  }catch(err){document.getElementById('success').textContent="❌ حدث خطأ في الإرسال";}
 });
 </script>
-
-
 </div>
 </body>
 </html>
